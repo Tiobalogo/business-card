@@ -1,0 +1,25 @@
+.main{
+     margin: 20px;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.avatar{
+      width: 150px;   
+}
+
+.card{
+    display: flex;
+    padding: 20px;
+    justify-content: space-around;
+    width: 500px;
+    margin: 0 auto;
+    text-align: center;
+
+    background-color: #ddebf8;
+    color: #2b2839;
+    border-bottom: 6px solid #d8cefe;
+}
+
+.border-blue{
+    border: 1px dotted rgb(57, 57, 148);
+}
